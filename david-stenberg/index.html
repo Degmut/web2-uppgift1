@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsiv Webbplats - Mörkt/Ljust Tema</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#">Hem</a></li>
+            <li><a href="#">Om oss</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <aside>
+            <h2>Senaste nytt!</h2>
+            <p> Lorem ipsum dolor sit amet consectetur, adipisicing elit.</p>
+        </aside>
+
+        <main>
+            <h1>Välkommen till vår nyhetsajt</h1>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quod vitae quas nisi similique, veniam
+                exercitationem ea, tempora ad dolorum deserunt quos aperiam non totam placeat nam. Voluptates voluptate
+                eius quam?</p>
+
+            <button class="theme-btn" onclick="toggleTheme()">Byt Tema</button>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Responsiv Webbplats</p>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            document.body.classList.toggle("dark-theme");
+        }
+    </script>
+
+</body>
+
+</html>
